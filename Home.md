@@ -14,7 +14,6 @@
 
 
 ### 🔧 트러블슈팅
-- [캐시 직렬화 문제](https://github.com/pocket-the-star/pts-api-server/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%BA%90%EC%8B%9C-%EC%A7%81%EB%A0%AC%ED%99%94-%EB%AC%B8%EC%A0%9C)
 - [테스트 컨텍스트 중복 로딩](https://github.com/pocket-the-star/pts-api-server/wiki/%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [캐시 직렬화 문제](https://github.com/pocket-the-star/pts-api-server/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%BA%90%EC%8B%9C-%EC%A7%81%EB%A0%AC%ED%99%94-%EB%AC%B8%EC%A0%9C)
 
